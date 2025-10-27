@@ -1,0 +1,56 @@
+.student-dashboard-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc, #ffb347, #ffcc33);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.loading-screen,
+.error-screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc, #ffb347);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+}
+
+.loading-text {
+  font-size: 1.25rem;
+  color: #f0f0f0;
+  animation: pulse 2s infinite;
+}
+
+.error-text {
+  font-size: 1.25rem;
+  color: #ffdddd;
+  font-weight: 600;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}
